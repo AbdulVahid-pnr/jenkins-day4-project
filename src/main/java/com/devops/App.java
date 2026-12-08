@@ -12,7 +12,7 @@ public class App {
 
         System.out.println("Java Maven Build");
 
-        int result = add(10, 20);
+        int result = add(10, 30);
 
         System.out.println("Addition Result: " + result);
     }
